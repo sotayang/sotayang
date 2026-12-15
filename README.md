@@ -10,7 +10,8 @@
 
 <div align="center">
   
-[![Total Stars](https://img.shields.io/badge/TOTAL%20STARS-1029-F8D866?style=for-the-badge&logo=github)](https://github.com/sotayang?tab=repositories)
+[![Total Stars](./assets/stars.svg)](https://github.com/sotayang?tab=repositories)
+[![HF Downloads](./assets/hf-downloads.svg)](https://huggingface.co/yzy666)
 
 </div>
 
