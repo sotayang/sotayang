@@ -10,7 +10,7 @@
 
 <div align="center">
   
-[![Total Stars](https://img.shields.io/github/stars/sotayang?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=TOTAL%20STARS&color=F8D866)](https://github.com/sotayang?tab=repositories)
+[![Total Stars](https://img.shields.io/badge/TOTAL%20STARS-1029-F8D866?style=for-the-badge&logo=github)](https://github.com/sotayang?tab=repositories)
 
 </div>
 
